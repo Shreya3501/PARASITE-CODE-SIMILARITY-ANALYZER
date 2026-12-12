@@ -1,4 +1,4 @@
-# 🚀 PARASITE-COMPILER
+# 🚀 Parasite: Code Similarity Analyser
 
 A modern web-based plagiarism analysis and code similarity visualization platform built with **React, TypeScript, Vite, and Tailwind CSS**. The application provides an intuitive interface for uploading source code, analyzing similarities, and generating detailed visual reports.
 
@@ -94,10 +94,6 @@ http://localhost:5173
 
 ---
 
-## 📸 Screenshots
-
-Add screenshots of your application here.
-
 Example:
 
 - Landing Page
@@ -131,13 +127,6 @@ Contributions are welcome!
 5. Open a Pull Request
 
 ---
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
 ## 👩‍💻 Author
 
 **Shreya Sunal**
